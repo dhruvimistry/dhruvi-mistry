@@ -51,7 +51,7 @@ function Qualifications() {
       <div className="border-t border-line">
         <article className="grid grid-cols-[180px_1fr] gap-8 border-b border-line py-10.5 max-md:grid-cols-1 max-md:gap-3.5 max-md:py-8">
           <div className="flex flex-col gap-1.5 font-mono text-[.7rem] font-medium uppercase tracking-wider text-muted">
-            <span>Jun 2025 — Present</span>
+            <span>Jun 2025 — Oct 2026</span>
             <span>Ahmedabad, India</span>
           </div>
           <div>
@@ -61,13 +61,13 @@ function Qualifications() {
             <h3 className={heading}>Pragnakalp Techlabs</h3>
             <p className="mb-5 text-[.85rem] text-muted">
               Software Trainee, Jun–Dec 2025 → Junior Software Developer, Dec
-              2025–Present
+              2025–Oct 2026
             </p>
             <div className="mt-7 rounded-2xl border border-line bg-panel p-6 max-sm:p-5">
               <p className="m-0 font-mono text-[.73rem] font-medium uppercase tracking-[.04em] text-signal">
                 AI Document Review Platform{" "}
                 <span className="text-muted">
-                  · US healthcare SaaS · Sept 2025–Present
+                  · US healthcare SaaS · Sept 2025–Oct 2026
                 </span>
               </p>
               <p className="mt-4 mb-0 max-w-175 leading-7 text-muted">
